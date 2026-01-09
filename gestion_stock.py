@@ -24,7 +24,7 @@ class GestionStock:
 gs1 = GestionStock("A001", "Camiseta Mbappé", 140, 10)
 gs2 = GestionStock("A002","Reloj Seiko Dial Azul", 300, 5)
 
-# Intentamos vender, en gs1 si dejara pero en el 2
+# Intentamos vender, en gs1 si dejara pero en el 2 no dejara
 gs1.vender(5)
 gs2.vender(10)
         
